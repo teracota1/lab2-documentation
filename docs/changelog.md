@@ -13,3 +13,5 @@
 - `190a8f6` — add unittests
 - `a22e39a` — add gitignore
 - `ee3a5e9` — add commits in changelog
+- `989d997` — fix class names in tests
+- `f4fd584` — ci: add GitHub Actions workflow
