@@ -12,3 +12,4 @@
 - `592048d` — docs: add root README
 - `190a8f6` — add unittests
 - `a22e39a` — add gitignore
+- `ee3a5e9` — add commits in changelog
