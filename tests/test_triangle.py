@@ -2,7 +2,7 @@ import unittest
 from src.triangle import area
 from src.triangle import perimeter
 
-class RectangleTestCase(unittest.TestCase):
+class TriangleTestCase(unittest.TestCase):
 
     def test_int_perimetr(self):
         result = perimeter(5, 6, 8)

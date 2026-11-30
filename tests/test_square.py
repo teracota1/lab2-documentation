@@ -2,7 +2,7 @@ import unittest
 from src.square import area
 from src.square import perimeter
 
-class RectangleTestCase(unittest.TestCase):
+class SquareTestCase(unittest.TestCase):
 
     def test_int_perimetr(self):
         result = perimeter(5)

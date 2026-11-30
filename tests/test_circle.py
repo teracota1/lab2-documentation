@@ -3,7 +3,7 @@ import math
 from src.circle import area
 from src.circle import perimeter
 
-class RectangleTestCase(unittest.TestCase):
+class CircleTestCase(unittest.TestCase):
 
     def test_int_perimetr(self):
         result = perimeter(5)
