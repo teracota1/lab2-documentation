@@ -7,3 +7,8 @@
 - `ba73fff` — docs: add docs for triangle functions
 - `e0e6188` — docs: add project overview
 - `f798a46` — docs: add project overview
+- `f79394e` — docs: add functions description
+- `f12edb7` — docs: add changelog
+- `592048d` — docs: add root README
+- `190a8f6` — add unittests
+- `a22e39a` — add gitignore
